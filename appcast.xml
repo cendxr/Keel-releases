@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Keel</title>
+        <item>
+            <title>0.2.0</title>
+            <pubDate>Sun, 06 Dec 2026 11:55:39 -0900</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>The island now shows timers from the Clock app</li>
+  <li>Keel can now update itself</li>
+  <li>Bug fixes and improvements</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.2.0/Keel-0.2.0.zip" length="1772292" type="application/octet-stream" sparkle:edSignature="ZMj+04B/6dLT3qbq3vYcjE85IUcF+CtWkuebth1rirp58x6+u9QYonAS1AzaHUq6+AldlnTtsxLJAGCYqvehBQ=="/>
+        </item>
+    </channel>
+</rss>
