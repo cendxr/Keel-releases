@@ -3,6 +3,30 @@
     <channel>
         <title>Keel</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Fri, 18 Dec 2026 15:07:10 -0900</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>New matte-black Lock Screen player with larger synced lyrics, and a compact card you can drag anywhere</li>
+  <li>New Brightness HUD in the notch that replaces Apple's brightness bar</li>
+  <li>New Focus HUD that shows when Do Not Disturb or a Focus turns on or off</li>
+  <li>New synced lyrics inside the expanded notch</li>
+  <li>Brightness, Volume, and Focus pills are taller, with larger icons and text and thicker sliders</li>
+  <li>Lyrics and the progress bar stay locked to the audio</li>
+  <li>Fixed Spotify ads showing in the notch and on the Lock Screen</li>
+  <li>Fixed multi-display full-screen detection</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.0/Keel-0.5.0.zip" length="2460718" type="application/octet-stream" sparkle:edSignature="U88UEpTKGr+NRBWJxlpgfVn7p8DtOHxlApYrIzdZW+Y577rq6ZzFJ1FNuT2M01ll+zaE8loE46x7A/FDkXRsDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.0/Keel5-4.delta" sparkle:deltaFrom="4" length="569062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hPpxySNnh6Wt+/OZrByq25CLmBxS9uIlPgAhTovE9D167+aAq6sNc47K2sgNv6iQzomwX+4c8KztO53S4yxhDA=="/>
+                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.0/Keel5-3.delta" sparkle:deltaFrom="3" length="693206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yXpt6A/sG72o3zXdlJo4KyP6dQ8mReWiJSQkyXNHQqHTX0hOVoNApYvv+ha+YpWrDal1P+4g8uP4ecDHfYuJDQ=="/>
+                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.0/Keel5-2.delta" sparkle:deltaFrom="2" length="776086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9WBSG8M1bkU7RJlQe4Z5pY6ZkDOvbHf4HjjD4WA+9b1AJiEyNNYDmbTo0rDTDjKJFuTaHtgm7KbchcRQdI+0Dw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.4.0</title>
             <pubDate>Fri, 11 Dec 2026 20:34:40 -0900</pubDate>
             <sparkle:version>4</sparkle:version>
@@ -16,7 +40,7 @@
   <li>Cleaner window cleanup when your Mac locks and unlocks</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.4.0/Keel-0.4.0.zip" length="2211314" type="application/octet-stream" sparkle:edSignature="qJayR5TV6+rBJbK0GD6xxdEk3CRdHZRl5jn1OnR005XHh1iuEvpjn4GyYvbOWDhLRp/b8TPBu++Wtlcf44coCg=="/>
+            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.0/Keel-0.4.0.zip" length="2211314" type="application/octet-stream" sparkle:edSignature="qJayR5TV6+rBJbK0GD6xxdEk3CRdHZRl5jn1OnR005XHh1iuEvpjn4GyYvbOWDhLRp/b8TPBu++Wtlcf44coCg=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.4.0/Keel4-3.delta" sparkle:deltaFrom="3" length="442450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dao9+AsdpXjRWDWapuHZoQAbFTGt0BAIscdW95M8jQZY8Si1DsDnw+Q6ozd0LFRwu6eRD84l9KMiBzhEeHEDAA=="/>
                 <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.4.0/Keel4-2.delta" sparkle:deltaFrom="2" length="551318" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dn7ZTUyTBoEwswwovxMgCkTyhEcUQXbOQ7UM8MRCAUZt3xY9DZPWcbStMBMsVZEqRAanQS20zE1zPBaRGfLtBw=="/>
@@ -35,24 +59,10 @@
   <li>Clicks outside the island now pass through to the app underneath</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.4.0/Keel-0.3.0.zip" length="1921970" type="application/octet-stream" sparkle:edSignature="OMgholxf05AnGcx8h/x3u6w/xZmo41CaY3YtehhEpqRcH8nTlM13CUcu1Bi0eSJ80fAt3zSPv0pu2RzAKiBUBA=="/>
+            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.0/Keel-0.3.0.zip" length="1921970" type="application/octet-stream" sparkle:edSignature="OMgholxf05AnGcx8h/x3u6w/xZmo41CaY3YtehhEpqRcH8nTlM13CUcu1Bi0eSJ80fAt3zSPv0pu2RzAKiBUBA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.3.0/Keel3-2.delta" sparkle:deltaFrom="2" length="299086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hDsgPrIPqKXiSr0KXRt3EDc8iHh7Y0GZBoNl1Ppj0JwSnLo8L6A21i7GcWwSFURMZ8iYB2G4B8tCSBZFvIzWDQ=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.0</title>
-            <pubDate>Sun, 06 Dec 2026 11:55:39 -0900</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<ul>
-  <li>The island now shows timers from the Clock app</li>
-  <li>Keel can now update itself</li>
-  <li>Bug fixes and improvements</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.4.0/Keel-0.2.0.zip" length="1772292" type="application/octet-stream" sparkle:edSignature="ZMj+04B/6dLT3qbq3vYcjE85IUcF+CtWkuebth1rirp58x6+u9QYonAS1AzaHUq6+AldlnTtsxLJAGCYqvehBQ=="/>
         </item>
     </channel>
 </rss>
