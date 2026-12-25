@@ -3,6 +3,39 @@
     <channel>
         <title>Keel</title>
         <item>
+            <title>0.7.0</title>
+            <pubDate>Thu, 24 Dec 2026 20:24:34 -0900</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li>The Lock Screen card grows into a full music player, with more room for lyrics</li>
+<li>New Linet app icon, and Linet now shows up in Command + Tab</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Checks for updates when it opens, when your Mac wakes and every 30 minutes, and downloads them quietly</li>
+<li>Choosing Later on an update is now remembered</li>
+<li>Settings makes clear that Spotify and Apple Music mean the desktop apps, not the websites</li>
+<li>Leftover Keel names inside the app now say Linet</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Fixed album covers disappearing after a pause or after a few songs</li>
+<li>Fixed paused tabs popping into the notch between songs</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.7.0/Linet-0.7.0.zip" length="5267978" type="application/octet-stream" sparkle:edSignature="1ajba67ObngYCU8/EWG88Mqt89nmwQ2bRwjvOqJ3TIEmhlq7klzjta2hU8ufc9bLthN97h2ja2UgOAjkLhsbBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.7.0/Linet9-8.delta" sparkle:deltaFrom="8" length="2401378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wU3wRZ8gbD7hxG3YoTtCdH1z+F4djffZ9wInFAB3h5XAA2Mlw0ZBkaAKtG9WH3O5PMyDkFveiy29FvdcsDvWAQ=="/>
+                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.7.0/Linet9-7.delta" sparkle:deltaFrom="7" length="2401898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zlZ1nhZvWAgv3yu1m94ptMUJdCdrdU60vmczIUvW/iasXH25yjlpYJSDQLnHQCoxSfMh6F801L9pGcodd81cDA=="/>
+                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.7.0/Linet9-6.delta" sparkle:deltaFrom="6" length="2640758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GZxLvjLF+SYx6U8W2bxWqXhdG943vY523jUy2no/ibqx9/teulwjS2B3udsSPWj8HxEFIpl2PLt9hs8LVMnvDw=="/>
+                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.7.0/Linet9-5.delta" sparkle:deltaFrom="5" length="2641002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nVGFzz9i1bVW0EqWTEXQppgTCSTIjCvfX4r2fWqPuWEFiwS1sp5CR1AwYGzw0I4TYt2p+gdDRMyYRjxXe2mIDQ=="/>
+                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.7.0/Linet9-4.delta" sparkle:deltaFrom="4" length="2640682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OH7DS77BBw0U0d9MjVZ9GCaEr+0QiytJaU3lvlSkEnXTTUpSY7RNZ9h9JVUmRcseopKn+jV0VCbqrthHwvacCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.6.1</title>
             <pubDate>Tue, 22 Dec 2026 17:03:37 -0900</pubDate>
             <sparkle:version>8</sparkle:version>
@@ -54,28 +87,6 @@
                 <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.6.0/Keel7-4.delta" sparkle:deltaFrom="4" length="1513758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wnvfRPRRbhy0WNotuO9HNn0f2ginSp/cpHlP4h5yY2fVXva5pTy3F/wo5rhRnxqsxu2aBKVtqK+dts31fIMZAQ=="/>
                 <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.6.0/Keel7-3.delta" sparkle:deltaFrom="3" length="1611958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZAXAwFGBMkKtfXDKlGtlhHpFOn5QygN8jbp8K0mTib8dQiCOrRzsNqqdupi5HW60u6AIO7g5ZuDkhKvky32VBA=="/>
                 <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.6.0/Keel7-2.delta" sparkle:deltaFrom="2" length="1665042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7knfYiwxkP8nw5yD3dtFqZAhJVQVgXlLMAXGdDukyJkHf81n9bD5VdhFYdeTk+wIQkxN/HY3mcvcgRSowD5xBg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.5.1</title>
-            <pubDate>Fri, 18 Dec 2026 20:42:14 -0900</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<ul>
-  <li>Brightness, Volume, Mute, and Focus HUDs are more compact, with tighter icon-to-slider spacing, no slider on the Mute pill, and smaller system Medium Focus labels with a smaller moon icon</li>
-  <li>Brightness and Volume bars now glide with a smooth 150ms ease-out fill, even during rapid taps and held keys</li>
-  <li>Mute and Focus now use matching quick, clean transitions</li>
-  <li>Fixed the notch remaining visible over native full-screen apps</li>
-  <li>Fixed Spotify ads appearing in the notch and Lock Screen player</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.1/Keel-0.5.1.zip" length="2510341" type="application/octet-stream" sparkle:edSignature="5wR0sTj2AWQIs3vqzFITmpqLSXnP3KDxknqMQolkD/Pl4QSfCCnd1Cz3MRFY8D4PcUvI9K1tzPcrpKXt/RW1Cg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.1/Keel6-5.delta" sparkle:deltaFrom="5" length="338582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zzsVT8MDgRpZCSja19qXy9WCqyQ/+G+/ibdhEyl9qThYdh0Foe5H6DaC8r2q1iDq6J7V5NAhC2EMm4y79+VXAw=="/>
-                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.1/Keel6-4.delta" sparkle:deltaFrom="4" length="622230" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m2T/XAeME3J41k0QAKB6vYwaoyo2qAQn3/IAquL6qBCgk4ucgRDhyVOKl9ZS3YfAbGhxMRMZbQQuJ369c+DDCg=="/>
-                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.1/Keel6-3.delta" sparkle:deltaFrom="3" length="739314" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S4lfrwyE42janc9QsIEIAKZ7VjEn7kx9fOndyt5Vh7xHvFWcL//sEZs523S7ekiPBF8+5IEXWCC49YQmIIgNDQ=="/>
-                <enclosure url="https://github.com/cendxr/Keel-releases/releases/download/v0.5.1/Keel6-2.delta" sparkle:deltaFrom="2" length="819926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jcMG1VjMR8nK+Ww2FXUqSv30Mnm3TPEw5eHbyPrq4w/FUncHq1uQPt/zgoX2VpfvfcwhBIBnSmKuwDTHPQJaDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
